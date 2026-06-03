@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Lumivate.DotJournal.Tests/Lumivate.DotJournal.Tests.csproj">
+    <Build Solution="Debug|*" Project="false" />
+  </Project>
+  <Project Path="Lumivate.DotJournal/Lumivate.DotJournal.csproj" />
+</Solution>
